@@ -36,7 +36,7 @@ public interface UserMapper extends Mapper<UserBean> {
 
 
 
-##### 测试方法
+##### 所有通用的CRUD方法
 ``` java
 public class MapperTest {
 
