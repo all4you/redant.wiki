@@ -14,7 +14,8 @@ public interface Mapper<T> extends InsertMapper<T>,UpdateMapper<T>,DeleteMapper<
 
 ##### 实体类
 ``` java
-@Table(name="user_bean",alias="u") // 使用@Table注解指定表名和别名，如果不指定会将类名根据驼峰转换为下划线的结果作为表名
+// 使用@Table注解指定表名和别名，如果不指定会将类名根据驼峰转换为下划线的结果作为表名
+@Table(name="user_bean",alias="u") 
 public class UserBean extends BaseBean {
 
     private Integer id;
